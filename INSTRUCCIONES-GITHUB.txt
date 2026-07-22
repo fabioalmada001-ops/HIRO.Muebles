@@ -1,0 +1,30 @@
+HIRO MUEBLES - COPIA DEL PROYECTO PARA GITHUB
+
+Esta carpeta contiene el codigo fuente del sitio HIRO Muebles.
+
+IMPORTANTE
+- GitHub guardara el codigo y el historial del proyecto.
+- GitHub Pages por si solo no puede ejecutar todas las funciones dinamicas de HIRO
+  (administracion, carga de imagenes, comentarios, reacciones y base de datos).
+- El sitio actualmente publicado puede seguir funcionando en su direccion de Sites.
+
+FORMA RECOMENDADA: GITHUB DESKTOP
+
+1. En GitHub crea un repositorio nuevo llamado hiro-muebles.
+2. Dejalo vacio: no agregues README, .gitignore ni licencia al crearlo.
+3. Instala y abre GitHub Desktop: https://desktop.github.com/
+4. En GitHub Desktop selecciona File > Clone repository.
+5. Elige el repositorio hiro-muebles y selecciona una carpeta de tu computadora.
+6. Descomprime HIRO-Muebles-GitHub.zip en otra ubicacion.
+7. Abre la carpeta hiro-muebles que esta dentro del ZIP.
+8. Copia TODO su contenido dentro de la carpeta clonada por GitHub Desktop.
+   Copia el contenido, no la carpeta exterior completa.
+9. Regresa a GitHub Desktop. Veras la lista de archivos modificados.
+10. En Summary escribe: Primera version del sitio HIRO
+11. Presiona Commit to main.
+12. Presiona Push origin.
+13. Entra a github.com, abre el repositorio y comprueba que aparezcan las carpetas
+    app, public, db y los archivos package.json y README.md.
+
+No publiques claves, contrasenas ni archivos .env si los agregas en el futuro.
+
